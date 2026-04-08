@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.weathertrump",
+  "appName": "Weather Trump",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
